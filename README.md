@@ -38,7 +38,7 @@ HF_API_KEY=your_huggingface_token
 Optional (default model is used if omitted):
 
 ```env
-HF_EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
+HF_EMBEDDING_MODEL=intfloat/e5-base-v2
 ```
 
 Get a free token at [Hugging Face → Settings → Access Tokens](https://huggingface.co/settings/tokens) (no billing).
